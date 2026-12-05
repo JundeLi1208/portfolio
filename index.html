@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Junde Li's portfolio of business analytics projects and writing on pricing, data warehouses, and data quality.">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:title" content="Junde Li | Business Analytics Portfolio">
+  <meta property="og:description" content="Selected analytics projects, technical case studies, and reflections by Junde Li.">
+  <meta property="og:type" content="website">
+  <title>Junde Li | Business Analytics Portfolio</title>
+  <script src="assets/site.js" defer></script>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="./">Junde Li<span>.</span></a>
+      <nav aria-label="Primary" id="navigation">
+        <a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button id="theme" type="button" hidden aria-pressed="false">Dark mode</button>
+        <button id="menu" type="button" hidden aria-controls="navigation" aria-expanded="false">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero shell" aria-labelledby="intro">
+      <div>
+        <p class="eyebrow">Business analytics portfolio</p>
+        <h1 id="intro">Junde Li<span>.</span></h1>
+        <p class="hero-lead">Master of Science in Business Analytics<br>University of Illinois Urbana-Champaign<br>Gies College of Business</p>
+        <p class="hero-summary">I’m interested in how data strategy, databases, and data quality shape pricing and business decisions.</p>
+        <a class="primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="hero-figure">
+        <svg viewBox="0 0 440 315" aria-hidden="true" focusable="false">
+          <defs><pattern id="chart-grid" width="33" height="33" patternUnits="userSpaceOnUse"><path d="M33 0H0V33" fill="none" stroke="currentColor" opacity=".22"/></pattern></defs>
+          <path d="M23 24h394v264H23z" fill="url(#chart-grid)"/>
+          <path d="M23 24v264h394" fill="none" stroke="currentColor" opacity=".45"/>
+          <path d="M40 249l69-48 54 17 69-85 60 23 99-90" fill="none" stroke="var(--chart-accent)" stroke-width="4"/>
+          <path d="M40 271l69-27 54-10 69-40 60-7 99-38" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="5 7" opacity=".55"/>
+          <g fill="var(--chart-accent)" stroke="var(--figure)" stroke-width="3"><circle cx="40" cy="249" r="6"/><circle cx="109" cy="201" r="6"/><circle cx="163" cy="218" r="6"/><circle cx="232" cy="133" r="6"/><circle cx="292" cy="156" r="6"/><circle cx="391" cy="66" r="8"/></g>
+          <circle cx="391" cy="66" r="18" fill="none" stroke="var(--chart-accent)" opacity=".6"/>
+        </svg>
+        <figcaption>Illustration of a trend line and individual observations</figcaption>
+      </figure>
+    </section>
+
+    <section class="shell work" id="work" aria-labelledby="work-title">
+      <p class="eyebrow">Portfolio</p>
+      <h2 id="work-title">Selected work</h2>
+      <div class="filters" id="filters" role="group" aria-label="Filter work by category" hidden>
+        <button data-filter="all" aria-pressed="true">All work</button>
+        <button data-filter="project" aria-pressed="false">Projects</button>
+        <button data-filter="case" aria-pressed="false">Case studies</button>
+        <button data-filter="essay" aria-pressed="false">Writing</button>
+      </div>
+      <p id="filter-status" class="visually-hidden" role="status"></p>
+      <div class="cards">
+        <article class="card" data-category="project">
+          <div class="art art-sales" aria-hidden="true"><span>Davis, CA</span><strong>$889,000</strong><span>Median valid sale price</span></div>
+          <div class="card-copy"><p class="eyebrow">Individual project</p><h3><a href="work.html#home-sales">College-Town Home Sales Interactive Analysis</a></h3><p>An interactive report on 35,442 home sales and how price rules change the story.</p></div>
+        </article>
+        <article class="card" data-category="project">
+          <div class="art art-warehouse" aria-hidden="true"><span>Education</span><span>Demographics</span><span>Labor &amp; prices</span><strong>Pricing warehouse</strong></div>
+          <div class="card-copy"><p class="eyebrow">Team course project</p><h3><a href="work.html#awg">Retail Pricing Data Warehouse for AWG</a></h3><p>A shared data model for bringing education, demographic, and labor context into retail pricing analysis.</p></div>
+        </article>
+        <article class="card" data-category="case">
+          <div class="art art-keys" aria-hidden="true"><span>UNITID</span><span>OPEID</span><span>State FIPS</span><span>SOC</span></div>
+          <div class="card-copy"><p class="eyebrow">Technical case study</p><h3><a href="work.html#integration">Multi-Source College Market Data Integration</a></h3><p>How institution, geography, occupation, and time keys connect sources at different levels of detail.</p></div>
+        </article>
+        <article class="card" data-category="case">
+          <div class="art art-quality" aria-hidden="true"><span>One sale</span><span>→</span><span>Two matches</span><strong>2×</strong></div>
+          <div class="card-copy"><p class="eyebrow">Course-based case study</p><h3><a href="work.html#validation">Data Quality Validation: Preventing Join Inflation</a></h3><p>A small example shows how duplicate keys can double a total and how to catch the problem.</p></div>
+        </article>
+        <article class="card" data-category="essay">
+          <div class="art art-grain" aria-hidden="true"><span>Sale A</span><span>Sale B</span><span>Sale C</span><strong>City summary</strong></div>
+          <div class="card-copy"><p class="eyebrow">Analytical essay</p><h3><a href="work.html#grain">Dimensional Modeling: Grain Before Metrics</a></h3><p>What a row represents determines which totals, ratios, and questions the data can support.</p></div>
+        </article>
+        <article class="card" data-category="essay">
+          <div class="art art-economics" aria-hidden="true"><span>Economics</span><span>↓</span><strong>Business analytics</strong></div>
+          <div class="card-copy"><p class="eyebrow">Personal reflection</p><h3><a href="work.html#economics">From Economics to Business Analytics</a></h3><p>From framing economic questions to building and communicating reproducible answers.</p></div>
+        </article>
+        <article class="card" data-category="case">
+          <div class="art art-agent" aria-hidden="true"><span>Define</span><span>Build</span><span>Verify</span><strong>↻</strong></div>
+          <div class="card-copy"><p class="eyebrow">Individual case study</p><h3><a href="work.html#agent">Building With a Coding Agent: A Verification-First Workflow</a></h3><p>How I directed the interface and used independent calculations to check what it reported.</p></div>
+        </article>
+        <article class="card" data-category="essay">
+          <div class="art art-presentation" aria-hidden="true"><span>Question</span><span>Warehouse</span><strong>Evidence</strong></div>
+          <div class="card-copy"><p class="eyebrow">Team project reflection</p><h3><a href="work.html#presentation">Turning a Data Warehouse Into a Stakeholder Presentation</a></h3><p>How to explain a pricing warehouse and prepare to answer questions about the full pipeline.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about" aria-labelledby="about-title">
+      <div class="shell about-inner">
+        <div><p class="eyebrow">Background</p><h2 id="about-title">About me</h2></div>
+        <div>
+          <p>I earned a Bachelor of Science in Economics from Syracuse University’s Maxwell School. I’m now pursuing a Master of Science in Business Analytics at the University of Illinois Urbana-Champaign’s Gies College of Business.</p>
+          <p>Economics gave me a way to frame questions about markets and pricing. In business analytics, I’m developing the practical side of that work, from querying a database with SQL and checking the quality of a join to explaining a result and the assumptions behind it.</p>
+          <p>My interests include business analytics, data strategy, pricing, databases, data quality, and decision-making. The projects here show how I work through questions where the answer depends on how the data is structured and measured.</p>
+          <p><a href="mailto:13203109983@163.com">13203109983@163.com</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="contact" class="site-footer">
+    <div class="shell footer-inner"><span>Junde Li</span><a href="mailto:13203109983@163.com">13203109983@163.com</a><a href="#main">Back to top ↑</a></div>
+  </footer>
+</body>
+</html>

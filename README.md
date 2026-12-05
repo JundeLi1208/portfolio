@@ -1,2 +1,34 @@
-# portfolio
-    Personal portfolio website for business analytics projects and creative work
+# Junde Li | Business Analytics Portfolio
+
+An English-language professional portfolio covering business analytics, retail pricing, data integration, and data quality. It includes eight projects and essays, with team course work clearly credited.
+
+## Structure
+
+- `index.html` contains the introduction, category filters, project index, and About section.
+- `work.html` contains the eight articles and their diagrams and tables.
+- `assets/site.css` and `assets/site.js` provide the layout, themes, mobile navigation, and filtering.
+- `assets/fonts/` contains the locally hosted font and its license.
+- `.github/workflows/pages.yml` deploys the static files from `main`.
+- `AGENT_LOG.md` records development and verification.
+
+## Local preview
+
+From the repository root, run:
+
+```sh
+python3 -m http.server 3000
+```
+
+Open http://localhost:3000/ in a browser. No package install or build step is required.
+
+## GitHub Pages deployment
+
+1. In the repository, open **Settings → Pages**. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+2. Merge an approved change into `main`. The deploy workflow runs on pushes to `main`. It can also be started manually from **Actions** with `main` selected.
+3. After a successful deployment, use the URL reported by the deploy job. For this repository, the expected URL is https://jundeli1208.github.io/portfolio/.
+
+## Attribution
+
+- The college-town analysis uses the College-town home sales dataset, version 1.0 (2026), from the University of Illinois–Deloitte Foundation Center for Business Emerging Technologies. See the [analysis repository](https://github.com/JundeLi1208/college-town-home-sales) for methods and provenance.
+- The AWG warehouse and presentation were team course work. Public inputs included College Scorecard, IPEDS, ACS, BLS CPI-U, and BLS OEWS.
+- The diagrams and illustrative examples were created for this portfolio. Instrument Sans is available under the [SIL Open Font License](assets/fonts/InstrumentSans-OFL.txt).
