@@ -95,3 +95,46 @@ if (filters) {
   });
   filters.hidden = false;
 }
+
+const lightbox = document.querySelector(".lightbox");
+if (lightbox && typeof lightbox.showModal === "function") {
+  const photos = [...document.querySelectorAll(".photo-card a")];
+  const image = lightbox.querySelector(".lightbox-image");
+  const title = lightbox.querySelector("#lightbox-title");
+  const caption = lightbox.querySelector("#lightbox-caption");
+  const position = lightbox.querySelector("#lightbox-position");
+  let current = 0;
+  let opener;
+
+  function showPhoto(index) {
+    current = (index + photos.length) % photos.length;
+    const link = photos[current];
+    const figure = link.closest("figure");
+    const photoTitle = figure.querySelector("h3").textContent;
+    image.alt = link.querySelector("img").alt;
+    image.src = link.href;
+    title.textContent = photoTitle;
+    caption.textContent = figure.querySelector("p").textContent;
+    position.textContent = `${current + 1} of ${photos.length} · ${photoTitle}`;
+  }
+
+  for (const [index, link] of photos.entries()) {
+    link.setAttribute("aria-haspopup", "dialog");
+    link.addEventListener("click", (event) => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      opener = link;
+      showPhoto(index);
+      lightbox.showModal();
+    });
+  }
+  for (const button of lightbox.querySelectorAll("[data-photo-step]")) {
+    button.addEventListener("click", () => showPhoto(current + Number(button.dataset.photoStep)));
+  }
+  lightbox.addEventListener("keydown", (event) => {
+    if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+    event.preventDefault();
+    showPhoto(current + (event.key === "ArrowRight" ? 1 : -1));
+  });
+  lightbox.addEventListener("close", () => opener.focus());
+}

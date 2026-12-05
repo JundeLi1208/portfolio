@@ -190,3 +190,34 @@ thead { background: var(--soft); }
   *, *::before, *::after { transition: none !important; }
   .card:hover { transform: none; }
 }
+
+.photography { padding-block: clamp(2.5rem, 6vw, 5.5rem); }
+.photo-credit { color: var(--muted); margin: .55rem 0 1.5rem; }
+.photo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.photo-card { background: var(--surface); border: 1px solid var(--line); }
+.photo-card a { display: block; background: var(--soft); }
+.photo-card img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.photo-card figcaption { padding: .8rem 1rem 1rem; }
+.photo-card figcaption p, .lightbox figcaption p { color: var(--muted); margin-top: .35rem; }
+.lightbox {
+  width: min(58rem, calc(100% - 1.5rem)); max-height: calc(100dvh - 1.5rem);
+  background: var(--surface); color: var(--ink); border: 1px solid var(--line);
+  padding: clamp(.7rem, 2vw, 1.25rem); overscroll-behavior: contain;
+}
+.lightbox::backdrop { background: rgb(8 15 19 / 84%); }
+body:has(.lightbox[open]) { overflow: hidden; }
+.lightbox-bar, .lightbox-controls { display: flex; justify-content: space-between; align-items: center; gap: .6rem; }
+.lightbox-bar { margin-bottom: .7rem; }
+.lightbox-controls { margin-top: .7rem; }
+.lightbox button { min-height: 44px; }
+.lightbox-image { display: block; width: 100%; height: min(58dvh, 42rem); object-fit: contain; background: var(--figure); }
+.lightbox figcaption { padding-top: .7rem; }
+@media (max-width: 850px) {
+  .photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 620px) {
+  .site-header nav { flex-wrap: wrap; }
+}
+@media (max-width: 480px) {
+  .photo-grid { grid-template-columns: minmax(0, 1fr); }
+}

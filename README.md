@@ -4,9 +4,10 @@ An English-language professional portfolio covering business analytics, retail p
 
 ## Structure
 
-- `index.html` contains the introduction, category filters, project index, and About section.
+- `index.html` contains the introduction, category filters, project index, About section, and photography gallery.
 - `work.html` contains the eight articles and their diagrams and tables.
 - `assets/site.css` and `assets/site.js` provide the layout, themes, mobile navigation, and filtering.
+- `assets/photos/` contains the gallery’s optimized photographs.
 - `assets/fonts/` contains the locally hosted font and its license.
 - `.github/workflows/pages.yml` deploys the static files from `main`.
 - `AGENT_LOG.md` records development and verification.
@@ -32,3 +33,5 @@ Open http://localhost:3000/ in a browser. No package install or build step is re
 - The college-town analysis uses the College-town home sales dataset, version 1.0 (2026), from the University of Illinois–Deloitte Foundation Center for Business Emerging Technologies. See the [analysis repository](https://github.com/JundeLi1208/college-town-home-sales) for methods and provenance.
 - The AWG warehouse and presentation were team course work. Public inputs included College Scorecard, IPEDS, ACS, BLS CPI-U, and BLS OEWS.
 - The diagrams and illustrative examples were created for this portfolio. Instrument Sans is available under the [SIL Open Font License](assets/fonts/InstrumentSans-OFL.txt).
+
+All photographs were taken by Junde Li. Open a photo to enlarge it and use the Previous and Next buttons or the arrow keys to browse.
