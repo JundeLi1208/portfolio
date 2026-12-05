@@ -15,7 +15,7 @@
     <div class="shell header-inner">
       <a class="wordmark" href="./">Junde Li<span>.</span></a>
       <nav aria-label="Primary" id="navigation">
-        <a href="./#work">Work</a><a href="./#about">About</a><a href="./#photography">Photography</a><a href="#contact">Contact</a>
+        <a href="./#work">Work</a><a href="./#skills">Skills</a><a href="./#about">About</a><a href="./#photography">Photography</a><a href="#contact">Contact</a>
       </nav>
       <div class="header-actions">
         <button id="theme" type="button" hidden aria-pressed="false">Dark mode</button>
@@ -28,57 +28,69 @@
     <header class="reading-intro">
       <a class="back" href="./#work">← All work</a>
       <h1>Projects &amp; writing</h1>
-      <nav aria-label="Work items" class="contents">
+    </header>
+    <div class="reading-layout">
+      <nav aria-label="Work items" class="contents" id="work-contents">
         <a href="#home-sales">Home sales analysis</a><a href="#awg">AWG warehouse</a>
         <a href="#integration">Source integration</a><a href="#validation">Join validation</a>
         <a href="#grain">Fact-table grain</a><a href="#economics">Economics to analytics</a>
         <a href="#agent">Coding agent workflow</a><a href="#presentation">Stakeholder presentation</a>
       </nav>
-    </header>
+      <div class="stories">
 
-    <article id="home-sales" class="story" aria-labelledby="home-sales-title">
-      <p class="eyebrow">Individual project</p>
-      <h2 id="home-sales-title">College-Town Home Sales Interactive Analysis</h2>
-      <p class="standfirst">What changes when you compare typical sale prices across college towns, and how much do extreme prices affect the rankings?</p>
-      <p>I directed and verified this public website, which analyzes 35,442 home sales across 18 cities near 11 university campuses. A coding agent implemented the interface in HTML, CSS, and JavaScript. The report calculates answers in the browser from the original CSV. The data is the College-town home sales dataset, version 1.0 (2026), from the University of Illinois–Deloitte Foundation Center for Business Emerging Technologies.</p>
-      <h3>Define the measures</h3>
-      <p>For valid-price calculations, the report includes sale prices from $10,000 through $5,000,000, inclusive. The median describes the middle sale and is less sensitive than the mean to extremes. Days on market is the contract date minus the listing date. That calculation requires both dates. Closing-year and closing-month analysis use the sale date. Listing ID identifies the sale record, so repeated addresses are retained.</p>
-      <table>
-        <caption>Findings reproduced from the source CSV</caption>
-        <thead><tr><th scope="col">Measure</th><th scope="col">Finding</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Median valid sale price</th><td>Davis, CA led at $889,000 across 941 valid-price sales.</td></tr>
-          <tr><th scope="row">Athens, GA price sensitivity</th><td>The all-row mean was $491,377, 32.8% above the $370,000 median. The source includes an $81.51 million value. Applying the price rule reduced the mean to $455,639 and moved Athens from 9th to 11th by mean price. The median stayed at $370,000.</td></tr>
-          <tr><th scope="row">Median days on market</th><td>The University of Georgia area had the slowest median at 27 days. Illinois Urbana-Champaign, Michigan, Virginia, and Wisconsin–Madison tied for the fastest at 7 days.</td></tr>
-        </tbody>
-      </table>
-      <h3>Explore and verify</h3>
-      <p>The Explore view lets visitors filter by city or campus area, closing year, exact bedroom count, sale price, living area, and basement status. The city map uses median coordinates from available sale records. The Compare view puts two cities or campus areas side by side with valid-price counts and median price, days on market, and campus distance. Independently controlled questions let visitors change inputs for bedroom-count comparisons, days on market in a price range, monthly closings, or distance to campus. Layout and controls were refined for phone and desktop use.</p>
-      <p>Verification included re-running core questions with a separate Python script, checking totals before and after the price rule, and comparing the same interactive settings against expected results. Of the 35,442 records, 35,371 met the price rule.</p>
-      <ul class="source-links">
-        <li><a href="https://jundeli1208.github.io/college-town-home-sales/" rel="external">Live analysis (external ↗)</a></li>
-        <li><a href="https://github.com/JundeLi1208/college-town-home-sales" rel="external">Source repository and data documentation (GitHub ↗)</a></li>
-      </ul>
-    </article>
+        <article id="home-sales" class="story" aria-labelledby="home-sales-title">
+          <p class="eyebrow">Individual project</p>
+          <h2 id="home-sales-title">College-Town Home Sales Interactive Analysis</h2>
+          <h3>Question</h3>
+          <p class="standfirst">What changes when you compare typical sale prices across college towns, and how much do extreme prices affect the rankings?</p>
+          <h3>My Role</h3>
+          <p>I directed and verified this public website, which analyzes 35,442 home sales across 18 cities near 11 university campuses. A coding agent implemented the interface in HTML, CSS, and JavaScript. The report calculates answers in the browser from the original CSV. The data is the College-town home sales dataset, version 1.0 (2026), from the University of Illinois–Deloitte Foundation Center for Business Emerging Technologies.</p>
+          <h3>Approach</h3>
+          <p>For valid-price calculations, the report includes sale prices from $10,000 through $5,000,000, inclusive. The median describes the middle sale and is less sensitive than the mean to extremes. Days on market is the contract date minus the listing date. That calculation requires both dates. Closing-year and closing-month analysis use the sale date. Listing ID identifies the sale record, so repeated addresses are retained.</p>
+          <h3>Evidence</h3>
+          <table>
+            <caption>Findings reproduced from the source CSV</caption>
+            <thead><tr><th scope="col">Measure</th><th scope="col">Finding</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Median valid sale price</th><td>Davis, CA led at $889,000 across 941 valid-price sales.</td></tr>
+              <tr><th scope="row">Athens, GA price sensitivity</th><td>The all-row mean was $491,377, 32.8% above the $370,000 median. The source includes an $81.51 million value. Applying the price rule reduced the mean to $455,639 and moved Athens from 9th to 11th by mean price. The median stayed at $370,000.</td></tr>
+              <tr><th scope="row">Median days on market</th><td>The University of Georgia area had the slowest median at 27 days. Illinois Urbana-Champaign, Michigan, Virginia, and Wisconsin–Madison tied for the fastest at 7 days.</td></tr>
+            </tbody>
+          </table>
+          <h3>Interactive exploration</h3>
+          <p>The Explore view lets visitors filter by city or campus area, closing year, exact bedroom count, sale price, living area, and basement status. The city map uses median coordinates from available sale records. The Compare view puts two cities or campus areas side by side with valid-price counts and median price, days on market, and campus distance. Independently controlled questions let visitors change inputs for bedroom-count comparisons, days on market in a price range, monthly closings, or distance to campus. Layout and controls were refined for phone and desktop use.</p>
+          <h3>Takeaway</h3>
+          <p>Verification included re-running core questions with a separate Python script, checking totals before and after the price rule, and comparing the same interactive settings against expected results. Of the 35,442 records, 35,371 met the price rule.</p>
+          <ul class="source-links">
+            <li><a href="https://jundeli1208.github.io/college-town-home-sales/" rel="external">Live analysis (external ↗)</a></li>
+            <li><a href="https://github.com/JundeLi1208/college-town-home-sales" rel="external">Source repository and data documentation (GitHub ↗)</a></li>
+          </ul>
+          <nav class="story-nav" aria-label="Browse from Home sales analysis"><a rel="next" href="#awg">Next: AWG warehouse →</a><a class="story-index" href="#work-contents">Work index ↑</a></nav>
+        </article>
 
-    <article id="awg" class="story" aria-labelledby="awg-title">
-      <p class="eyebrow">Team course project</p>
-      <h2 id="awg-title">Retail Pricing Data Warehouse for AWG</h2>
-      <p class="standfirst">The team built a warehouse to bring market context into retail pricing analysis for AWG, the course project’s stakeholder.</p>
-      <p>Our team integrated College Scorecard and IPEDS for institution data, the American Community Survey (ACS) for demographic context, and two Bureau of Labor Statistics products. CPI-U provided price-level context and Occupational Employment and Wage Statistics (OEWS) provided occupational wage context. These sources measure different populations, periods, and geographic units, so the warehouse needed to preserve those distinctions.</p>
-      <div class="diagram warehouse-flow" aria-label="Education, demographics, and labor and price context feed a shared warehouse for pricing analysis">
-        <span>Education</span><span>Demographics</span><span>Labor &amp; prices</span><strong>Shared warehouse → Pricing analysis</strong>
+        <article id="awg" class="story" aria-labelledby="awg-title">
+          <p class="eyebrow">Team course project</p>
+          <h2 id="awg-title">Retail Pricing Data Warehouse for AWG</h2>
+          <p class="standfirst">The team built a warehouse to bring market context into retail pricing analysis for AWG, the course project’s stakeholder.</p>
+          <h3>Approach</h3>
+          <p>Our team integrated College Scorecard and IPEDS for institution data, the American Community Survey (ACS) for demographic context, and two Bureau of Labor Statistics products. CPI-U provided price-level context and Occupational Employment and Wage Statistics (OEWS) provided occupational wage context. These sources measure different populations, periods, and geographic units, so the warehouse needed to preserve those distinctions.</p>
+          <div class="diagram warehouse-flow" aria-label="Education, demographics, and labor and price context feed a shared warehouse for pricing analysis">
+            <span>Education</span><span>Demographics</span><span>Labor &amp; prices</span><strong>Shared warehouse → Pricing analysis</strong>
       </div>
-      <h3>My contribution</h3>
+      <h3>My Role</h3>
       <p>I contributed to schema decisions, source integration, validation, and interpretation. That meant considering what each row represented, how source identifiers could align, and what checks could detect row multiplication or missing matches. In interpreting a result, I considered whether its geography and period supported the comparison being made.</p>
+      <h3>Takeaway</h3>
       <p>The analytical tools were a relational warehouse schema, SQL joins, and checks on key uniqueness and row counts. Education, demographic, inflation, and wage measures supplied context for the pricing question. This case study covers the public-source integration and modeling decisions from the team’s course work.</p>
+      <nav class="story-nav" aria-label="Browse from AWG warehouse"><a rel="prev" href="#home-sales">← Previous: Home sales analysis</a><a rel="next" href="#integration">Next: Source integration →</a><a class="story-index" href="#work-contents">Work index ↑</a></nav>
     </article>
 
     <article id="integration" class="story" aria-labelledby="integration-title">
       <p class="eyebrow">Technical case study</p>
       <h2 id="integration-title">Multi-Source College Market Data Integration</h2>
       <p class="standfirst">A college identifier, a state code, and an occupation code describe different entities. Each belongs at a specific point in the integration.</p>
+      <h3>Approach</h3>
       <p>Drawing on my schema and integration work in the team course project, this case study explains how I would structure the joins. Start with an institution-period record. Use UNITID to connect Scorecard records to IPEDS at a compatible institution and period. Treat OPEID as a separate identifier and check the mapping before using it as a crosswalk. Branch campuses and reporting entities can make those mappings many-to-one or one-to-many.</p>
+      <h3>Example</h3>
       <figure class="flow">
         <ol>
           <li><strong>Resolve institutions</strong><span>Scorecard + IPEDS → UNITID, with OPEID mapping checked</span></li>
@@ -99,13 +111,16 @@
           <tr><th scope="row">BLS OEWS</th><td>Geography, SOC, and release for the chosen wage series</td><td>Occupational wage context</td></tr>
         </tbody>
       </table>
+      <h3>Takeaway</h3>
       <p>Preserve leading zeros in codes and confirm that periods and geographic boundaries match. For a state-level comparison, use compatible state-level records and retain the estimate definition and release. A national CPI-U series can supply a common time reference. An OEWS row describes pay for an occupation in a geography and release, so attaching multiple SOC rows to an institution changes the output grain to institution by occupation. If the analysis needs one row per institution, select a specific occupational measure or keep wages in a separate fact table.</p>
+      <nav class="story-nav" aria-label="Browse from Source integration"><a rel="prev" href="#awg">← Previous: AWG warehouse</a><a rel="next" href="#validation">Next: Join validation →</a><a class="story-index" href="#work-contents">Work index ↑</a></nav>
     </article>
 
     <article id="validation" class="story" aria-labelledby="validation-title">
       <p class="eyebrow">Course-based learning artifact</p>
       <h2 id="validation-title">Data Quality Validation: Preventing Join Inflation</h2>
       <p class="standfirst">A LEFT JOIN can keep every sale and still double the amount attributed to a sale.</p>
+      <h3>Example</h3>
       <p>I use this original teaching example to explain SQL join cardinality. The sales table has two transactions totaling $450. Location A appears twice in the dimension and B has no matching dimension row. Joining on location alone returns two copies of S1 and one unmatched S2, for three rows totaling $650.</p>
       <table>
         <caption>Illustrative LEFT JOIN output with duplicate and missing keys</caption>
@@ -116,27 +131,35 @@
           <tr><td>S2</td><td>B</td><td>No match</td><td>$250</td></tr>
         </tbody>
       </table>
+      <h3>Approach</h3>
       <p>An INNER JOIN keeps only matched rows, so it drops S2 but still repeats S1. A LEFT JOIN keeps unmatched sales with null dimension columns, which helps expose orphan rows. A FULL OUTER JOIN also exposes dimension rows with no sale. All three can repeat facts when keys have multiple matches.</p>
       <div class="checks">
         <section><h3>Before joining</h3><ul><li>Define the fact grain and baseline count and sum.</li><li>Group the dimension by the proposed key to find duplicates.</li><li>Check for null keys and identify unmatched fact keys.</li></ul></section>
         <section><h3>After joining</h3><ul><li>Compare row count, distinct sale count, and total amount to the baseline.</li><li>Review unmatched and repeated IDs individually.</li><li>Use the dimension version valid on the sale date when history matters, then rerun the checks.</li></ul></section>
       </div>
+      <h3>Takeaway</h3>
       <p>If A resolves to one valid label, a LEFT JOIN restores two rows and $450. The orphan at B still needs investigation. The example is synthetic and represents course-based learning.</p>
+      <nav class="story-nav" aria-label="Browse from Join validation"><a rel="prev" href="#integration">← Previous: Source integration</a><a rel="next" href="#grain">Next: Fact-table grain →</a><a class="story-index" href="#work-contents">Work index ↑</a></nav>
     </article>
 
     <article id="grain" class="story" aria-labelledby="grain-title">
       <p class="eyebrow">Analytical essay</p>
       <h2 id="grain-title">Dimensional Modeling: Grain Before Metrics</h2>
       <p class="standfirst">Before writing a query, finish the sentence “One row represents…”</p>
+      <h3>Approach</h3>
       <p>In a home-sales fact table, one row might represent one completed sale. That grain lets us add sale prices across distinct transactions and count sales by city or year. A city-level summary represents one city for a given period. Its sums and counts can roll up across disjoint groups, but the summary has lost the individual records needed to answer transaction-level questions.</p>
+      <h3>Example</h3>
       <table>
         <caption>Original example with two individual home sales</caption>
         <thead><tr><th scope="col">Sale</th><th scope="col">Price</th><th scope="col">Area</th><th scope="col">Price per sq ft</th></tr></thead>
         <tbody><tr><th scope="row">A</th><td>$200,000</td><td>1,000 sq ft</td><td>$200</td></tr>
         <tr><th scope="row">B</th><td>$600,000</td><td>2,000 sq ft</td><td>$300</td></tr></tbody>
       </table>
+      <h3>Takeaway</h3>
       <p>Price and area are additive in this example. Price per square foot is a ratio. For the combined rate, divide $800,000 by 3,000 square feet to get about $267 per square foot. The simple mean of the two sale-level ratios is $250 and answers a different question because it gives each sale equal weight. Medians also require the underlying distribution. A city summary containing just total price, total area, and count cannot tell us how many individual homes sold above $500,000.</p>
+      <h3>My Role</h3>
       <p>I wrote this example to illustrate dimensional modeling and how to carry the numerator and denominator through aggregation. The figures are synthetic.</p>
+      <nav class="story-nav" aria-label="Browse from Fact-table grain"><a rel="prev" href="#validation">← Previous: Join validation</a><a rel="next" href="#economics">Next: Economics to analytics →</a><a class="story-index" href="#work-contents">Work index ↑</a></nav>
     </article>
 
     <article id="economics" class="story" aria-labelledby="economics-title">
@@ -144,29 +167,44 @@
       <h2 id="economics-title">From Economics to Business Analytics</h2>
       <div class="pathway"><span>Syracuse University · Economics</span><span aria-hidden="true">→</span><strong>Illinois Urbana-Champaign · Business Analytics</strong></div>
       <p>I earned a Bachelor of Science in Economics at Syracuse University’s Maxwell School. I’m now pursuing a Master of Science in Business Analytics at the Gies College of Business at the University of Illinois Urbana-Champaign.</p>
+      <h3>Approach</h3>
       <p>Economics gives me a starting point for asking questions about markets, prices, and decisions. In business analytics, I’m learning how to carry a question through the practical steps of answering it. I want to determine what a database records, use SQL to assemble the relevant data, and validate the result before I explain it to someone else.</p>
+      <h3>Takeaway</h3>
       <p>The work featured here gives those steps a concrete setting. A price comparison depends on which observations qualify, while a warehouse metric depends on the grain and keys used to build it. Communicating a result means explaining those choices and the limits they place on the interpretation. This is my reflection on what I’m developing through coursework and project work.</p>
+      <nav class="story-nav" aria-label="Browse from Economics to analytics"><a rel="prev" href="#grain">← Previous: Fact-table grain</a><a rel="next" href="#agent">Next: Coding agent workflow →</a><a class="story-index" href="#work-contents">Work index ↑</a></nav>
     </article>
 
     <article id="agent" class="story" aria-labelledby="agent-title">
       <p class="eyebrow">Individual case study</p>
       <h2 id="agent-title">Building With a Coding Agent: A Verification-First Workflow</h2>
       <p class="standfirst">I directed the college-town home sales project and checked the analysis. The coding agent built the interface.</p>
+      <h3>Approach</h3>
       <ol class="steps"><li>Specify the question and formula</li><li>Build and exercise the controls</li><li>Check an independent calculation</li><li>Refine and test again</li></ol>
+      <h3>My Role</h3>
       <p>I directed the requirements, clarified formulas, checked calculations, and tested the interactive settings. I requested several improvement rounds covering the Explore filters, city comparisons, mobile layouts, and methods documentation. For example, I clarified the valid-price bounds and used known filter settings to check that the displayed counts and medians corresponded to the selected records.</p>
+      <h3>Takeaway</h3>
       <p>A plausible chart can still reflect the wrong date field, denominator, or record selection. The project’s standalone Python check calculates core answers directly from the source CSV, separately from the browser implementation. Comparing those results with the interface helps detect cases where the code runs successfully but the reported answer differs from the analytical definition.</p>
       <p>The underlying dataset and public source are documented in the <a href="#home-sales">home sales case study</a>.</p>
+      <nav class="story-nav" aria-label="Browse from Coding agent workflow"><a rel="prev" href="#economics">← Previous: Economics to analytics</a><a rel="next" href="#presentation">Next: Stakeholder presentation →</a><a class="story-index" href="#work-contents">Work index ↑</a></nav>
     </article>
 
     <article id="presentation" class="story" aria-labelledby="presentation-title">
       <p class="eyebrow">Team course project reflection</p>
       <h2 id="presentation-title">Turning a Data Warehouse Into a Stakeholder Presentation</h2>
       <p class="standfirst">For the AWG course presentation, the team had to explain how warehouse design supported a retail pricing question and how a stakeholder could assess the evidence.</p>
+      <h3>Approach</h3>
       <ol class="steps"><li>State the stakeholder question</li><li>Trace the warehouse path</li><li>Show the validation evidence</li></ol>
       <p>I would open with the decision the pricing analysis is meant to inform, then explain why institution, demographic, labor, and inflation context matters. From there, a single diagram can show which public sources supplied that context, how rows moved through the warehouse, and where the reported measure was computed.</p>
+      <h3>Evidence</h3>
       <p>Evidence belongs next to the result it supports. For a joined measure, I would show the grain, the keys used, and which counts and totals were checked. I would also state which geographic and time limits apply. That gives the audience a way to assess how far the comparison can be carried.</p>
-      <p>Preparing for any-member, any-part Q&amp;A meant being ready to explain the whole pipeline, including parts another teammate worked on. My own contribution to the underlying team project included schema decisions, source integration, validation, and interpretation. The <a href="#awg">warehouse case study</a> describes the sources and design.</p>
+      <h3>My Role</h3>
+      <p>My own contribution to the underlying team project included schema decisions, source integration, validation, and interpretation. The <a href="#awg">warehouse case study</a> describes the sources and design.</p>
+      <h3>Takeaway</h3>
+      <p>Preparing for any-member, any-part Q&amp;A meant being ready to explain the whole pipeline, including parts another teammate worked on.</p>
+      <nav class="story-nav" aria-label="Browse from Stakeholder presentation"><a rel="prev" href="#agent">← Previous: Coding agent workflow</a><a class="story-index" href="#work-contents">Work index ↑</a></nav>
     </article>
+      </div>
+    </div>
   </main>
   <footer id="contact" class="site-footer">
     <div class="shell footer-inner"><span>Junde Li</span><a href="mailto:13203109983@163.com">13203109983@163.com</a><a href="#main">Back to top ↑</a></div>

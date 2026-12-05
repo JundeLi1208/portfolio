@@ -15,3 +15,9 @@ Junde Li requested an English-language professional portfolio on a new branch, b
 Junde Li supplied ten original photographs across two batches and requested a responsive gallery with an accessible lightbox. Prepared homepage and navigation changes, original titles and captions, descriptive alternative text, and keyboard and touch controls. Matched all ten originals from the uploaded archive to their captions. Exported sRGB WebP images with a 1,600-pixel maximum dimension, stripped embedded metadata, and removed the temporary test images.
 
 Verified all ten repository-relative images in the gallery and lightbox in Chromium at 320, 375, 768, and 1280 px in both themes. Checked touch, arrow-key navigation, Escape, focus return, and horizontal overflow.
+
+## December 4, 2026 · Portfolio Improvement Round 2
+
+Junde Li requested a faster employer review on the existing pull request. Featured the college-town home-sales project with verified figures and links to the report and source. Added seven evidence links grouped by skill area, standardized card labels and methods, and added article headings, a current-article index, and Previous and Next navigation. Preserved the eight articles, ten photo assets, and project and photography credits.
+
+Tested both pages in Chromium at 320, 375, 768, and 1280 px, including light and dark modes, keyboard navigation, filters, the mobile menu, theme persistence, and all ten gallery and lightbox images. Verified internal anchors, work-item navigation, and the GitHub source URL. GitHub reports the expected Live Site URL as successfully deployed. The cloud proxy denied direct requests to that Pages host.

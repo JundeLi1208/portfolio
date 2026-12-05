@@ -18,7 +18,7 @@
     <div class="shell header-inner">
       <a class="wordmark" href="./">Junde Li<span>.</span></a>
       <nav aria-label="Primary" id="navigation">
-        <a href="#work">Work</a><a href="#about">About</a><a href="#photography">Photography</a><a href="#contact">Contact</a>
+        <a href="#work">Work</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#photography">Photography</a><a href="#contact">Contact</a>
       </nav>
       <div class="header-actions">
         <button id="theme" type="button" hidden aria-pressed="false">Dark mode</button>
@@ -61,39 +61,111 @@
       </div>
       <p id="filter-status" class="visually-hidden" role="status"></p>
       <div class="cards">
-        <article class="card" data-category="project">
-          <div class="art art-sales" aria-hidden="true"><span>Davis, CA</span><strong>$889,000</strong><span>Median valid sale price</span></div>
-          <div class="card-copy"><p class="eyebrow">Individual project</p><h3><a href="work.html#home-sales">College-Town Home Sales Interactive Analysis</a></h3><p>An interactive report on 35,442 home sales and how price rules change the story.</p></div>
+        <article class="card featured" data-category="project">
+          <div class="featured-copy">
+            <p class="eyebrow">Featured project · Individual</p>
+            <h3>College-Town Home Sales Interactive Analysis</h3>
+            <p>Explore how sale prices and market speed vary across college towns, and see what changes when extreme prices are filtered out.</p>
+            <p class="methods">Price validation · Medians · Interactive comparisons</p>
+            <div class="project-links">
+              <a class="project-button" href="https://jundeli1208.github.io/college-town-home-sales/" rel="external">Live Site ↗</a>
+              <a class="project-button secondary-button" href="https://github.com/JundeLi1208/college-town-home-sales" rel="external">GitHub ↗</a>
+              <a href="work.html#home-sales">Read the case study <span class="visually-hidden">for College-Town Home Sales Interactive Analysis</span> →</a>
+            </div>
+          </div>
+          <div class="featured-data">
+            <p class="featured-price"><strong>$889,000</strong><span>Davis, CA median valid sale price</span></p>
+            <dl>
+              <div><dt>Home sales</dt><dd>35,442</dd></div>
+              <div><dt>Cities</dt><dd>18</dd></div>
+              <div><dt>Campuses</dt><dd>11</dd></div>
+            </dl>
+          </div>
         </article>
         <article class="card" data-category="project">
           <div class="art art-warehouse" aria-hidden="true"><span>Education</span><span>Demographics</span><span>Labor &amp; prices</span><strong>Pricing warehouse</strong></div>
-          <div class="card-copy"><p class="eyebrow">Team course project</p><h3><a href="work.html#awg">Retail Pricing Data Warehouse for AWG</a></h3><p>A shared data model for bringing education, demographic, and labor context into retail pricing analysis.</p></div>
+          <div class="card-copy">
+            <p class="eyebrow">Team · Course project</p>
+            <h3>Retail Pricing Data Warehouse for AWG</h3>
+            <p class="card-description">A shared data model for bringing education, demographic, and labor context into retail pricing analysis.</p>
+            <p class="methods">Warehouse schema · SQL joins · Pricing context</p>
+            <a class="card-link" href="work.html#awg">Read work item<span class="visually-hidden">: Retail Pricing Data Warehouse for AWG</span> →</a>
+          </div>
         </article>
         <article class="card" data-category="case">
           <div class="art art-keys" aria-hidden="true"><span>UNITID</span><span>OPEID</span><span>State FIPS</span><span>SOC</span></div>
-          <div class="card-copy"><p class="eyebrow">Technical case study</p><h3><a href="work.html#integration">Multi-Source College Market Data Integration</a></h3><p>How institution, geography, occupation, and time keys connect sources at different levels of detail.</p></div>
+          <div class="card-copy">
+            <p class="eyebrow">Case Study</p>
+            <h3>Multi-Source College Market Data Integration</h3>
+            <p class="card-description">How institution, geography, occupation, and time keys connect sources at different levels of detail.</p>
+            <p class="methods">UNITID and OPEID · Geography · Join grain</p>
+            <a class="card-link" href="work.html#integration">Read work item<span class="visually-hidden">: Multi-Source College Market Data Integration</span> →</a>
+          </div>
         </article>
         <article class="card" data-category="case">
           <div class="art art-quality" aria-hidden="true"><span>One sale</span><span>→</span><span>Two matches</span><strong>2×</strong></div>
-          <div class="card-copy"><p class="eyebrow">Course-based case study</p><h3><a href="work.html#validation">Data Quality Validation: Preventing Join Inflation</a></h3><p>A small example shows how duplicate keys can double a total and how to catch the problem.</p></div>
+          <div class="card-copy">
+            <p class="eyebrow">Case Study · Course example</p>
+            <h3>Data Quality Validation: Preventing Join Inflation</h3>
+            <p class="card-description">A small example shows how duplicate keys can double a total and how to catch the problem.</p>
+            <p class="methods">Join cardinality · Orphan rows · Reconciliation</p>
+            <a class="card-link" href="work.html#validation">Read work item<span class="visually-hidden">: Data Quality Validation: Preventing Join Inflation</span> →</a>
+          </div>
         </article>
         <article class="card" data-category="essay">
           <div class="art art-grain" aria-hidden="true"><span>Sale A</span><span>Sale B</span><span>Sale C</span><strong>City summary</strong></div>
-          <div class="card-copy"><p class="eyebrow">Analytical essay</p><h3><a href="work.html#grain">Dimensional Modeling: Grain Before Metrics</a></h3><p>What a row represents determines which totals, ratios, and questions the data can support.</p></div>
+          <div class="card-copy">
+            <p class="eyebrow">Case Study · Analytical essay</p>
+            <h3>Dimensional Modeling: Grain Before Metrics</h3>
+            <p class="card-description">What a row represents determines which totals, ratios, and questions the data can support.</p>
+            <p class="methods">Fact grain · Additive measures · Ratios</p>
+            <a class="card-link" href="work.html#grain">Read work item<span class="visually-hidden">: Dimensional Modeling: Grain Before Metrics</span> →</a>
+          </div>
         </article>
         <article class="card" data-category="essay">
           <div class="art art-economics" aria-hidden="true"><span>Economics</span><span>↓</span><strong>Business analytics</strong></div>
-          <div class="card-copy"><p class="eyebrow">Personal reflection</p><h3><a href="work.html#economics">From Economics to Business Analytics</a></h3><p>From framing economic questions to building and communicating reproducible answers.</p></div>
+          <div class="card-copy">
+            <p class="eyebrow">Reflection</p>
+            <h3>From Economics to Business Analytics</h3>
+            <p class="card-description">From framing economic questions to building and communicating reproducible answers.</p>
+            <p class="methods">Economics · SQL · Communicating results</p>
+            <a class="card-link" href="work.html#economics">Read work item<span class="visually-hidden">: From Economics to Business Analytics</span> →</a>
+          </div>
         </article>
         <article class="card" data-category="case">
           <div class="art art-agent" aria-hidden="true"><span>Define</span><span>Build</span><span>Verify</span><strong>↻</strong></div>
-          <div class="card-copy"><p class="eyebrow">Individual case study</p><h3><a href="work.html#agent">Building With a Coding Agent: A Verification-First Workflow</a></h3><p>How I directed the interface and used independent calculations to check what it reported.</p></div>
+          <div class="card-copy">
+            <p class="eyebrow">Individual · Case Study</p>
+            <h3>Building With a Coding Agent: A Verification-First Workflow</h3>
+            <p class="card-description">How I directed the interface and used independent calculations to check what it reported.</p>
+            <p class="methods">Requirements · Independent checks · UI testing</p>
+            <a class="card-link" href="work.html#agent">Read work item<span class="visually-hidden">: Building With a Coding Agent: A Verification-First Workflow</span> →</a>
+          </div>
         </article>
         <article class="card" data-category="essay">
           <div class="art art-presentation" aria-hidden="true"><span>Question</span><span>Warehouse</span><strong>Evidence</strong></div>
-          <div class="card-copy"><p class="eyebrow">Team project reflection</p><h3><a href="work.html#presentation">Turning a Data Warehouse Into a Stakeholder Presentation</a></h3><p>How to explain a pricing warehouse and prepare to answer questions about the full pipeline.</p></div>
+          <div class="card-copy">
+            <p class="eyebrow">Team · Course project reflection</p>
+            <h3>Turning a Data Warehouse Into a Stakeholder Presentation</h3>
+            <p class="card-description">How to explain a pricing warehouse and prepare to answer questions about the full pipeline.</p>
+            <p class="methods">Pricing questions · Validation evidence · Q&amp;A</p>
+            <a class="card-link" href="work.html#presentation">Read work item<span class="visually-hidden">: Turning a Data Warehouse Into a Stakeholder Presentation</span> →</a>
+          </div>
         </article>
       </div>
+    </section>
+
+    <section id="skills" class="shell skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Evidence of skills</h2>
+      <dl class="evidence">
+        <div><dt>SQL and relational databases</dt><dd><a href="work.html#awg">AWG pricing warehouse</a> <span aria-hidden="true">·</span> <a href="work.html#validation">Join validation</a></dd></div>
+        <div><dt>Dimensional modeling and grain</dt><dd><a href="work.html#grain">Grain Before Metrics</a></dd></div>
+        <div><dt>Data integration and join keys</dt><dd><a href="work.html#integration">College market data integration</a></dd></div>
+        <div><dt>Data-quality validation</dt><dd><a href="work.html#validation">Preventing Join Inflation</a> <span aria-hidden="true">·</span> <a href="work.html#home-sales">Home-sales price checks</a></dd></div>
+        <div><dt>Pricing and business analysis</dt><dd><a href="work.html#awg">AWG pricing warehouse</a> <span aria-hidden="true">·</span> <a href="work.html#home-sales">Home-sales comparisons</a></dd></div>
+        <div><dt>Stakeholder communication</dt><dd><a href="work.html#presentation">Warehouse presentation</a></dd></div>
+        <div><dt>Interactive web analysis</dt><dd><a href="work.html#home-sales">Home-sales interactive report</a> <span aria-hidden="true">·</span> <a href="work.html#agent">Verification-first workflow</a></dd></div>
+      </dl>
     </section>
 
     <section id="about" class="about" aria-labelledby="about-title">

@@ -4,13 +4,17 @@ An English-language professional portfolio covering business analytics, retail p
 
 ## Structure
 
-- `index.html` contains the introduction, category filters, project index, About section, and photography gallery.
-- `work.html` contains the eight articles and their diagrams and tables.
+- `index.html` contains the introduction, featured home-sales project, category filters, evidence of skills, About section, and photography gallery.
+- `work.html` contains the eight articles, their diagrams and tables, and navigation between work items.
 - `assets/site.css` and `assets/site.js` provide the layout, themes, mobile navigation, and filtering.
 - `assets/photos/` contains the gallery’s optimized photographs.
 - `assets/fonts/` contains the locally hosted font and its license.
 - `.github/workflows/pages.yml` deploys the static files from `main`.
 - `AGENT_LOG.md` records development and verification.
+
+## Portfolio improvements
+
+The photography gallery adds ten original images and a keyboard-accessible lightbox. Round 2 gives the home-sales project a prominent spot, connects seven skill areas to published work, and adds a work index that highlights the current article, with Previous and Next links.
 
 ## Local preview
 
