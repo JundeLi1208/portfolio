@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Junde Li's portfolio of business analytics projects and writing on pricing, data warehouses, and data quality.">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:title" content="Junde Li | Business Analytics Portfolio">
+  <meta property="og:description" content="Selected analytics projects, technical case studies, and reflections by Junde Li.">
+  <meta property="og:type" content="website">
+  <title>Junde Li | Business Analytics Portfolio</title>
+  <script src="assets/site.js" defer></script>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="./">Junde Li<span>.</span></a>
+      <nav aria-label="Primary" id="navigation">
+        <a href="#work">Work</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#photography">Photography</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button id="theme" type="button" hidden aria-pressed="false">Dark mode</button>
+        <button id="menu" type="button" hidden aria-controls="navigation" aria-expanded="false">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero shell" aria-labelledby="intro">
+      <div>
+        <p class="eyebrow">Business analytics · Portfolio</p>
+        <h1 id="intro">Junde Li<span>.</span></h1>
+        <p class="hero-lead">Master of Science in Business Analytics</p>
+        <p class="hero-school">University of Illinois Urbana-Champaign<br>Gies College of Business</p>
+        <p class="hero-summary">My work spans housing market analysis, a team-built retail pricing warehouse, and methods for checking whether data supports a decision.</p>
+        <div class="hero-actions">
+          <a class="primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+          <a class="contact-link" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <svg viewBox="0 0 440 315" aria-hidden="true" focusable="false">
+          <defs><pattern id="chart-grid" width="33" height="33" patternUnits="userSpaceOnUse"><path d="M33 0H0V33" fill="none" stroke="currentColor" opacity=".22"/></pattern></defs>
+          <path d="M23 24h394v264H23z" fill="url(#chart-grid)"/>
+          <path d="M23 24v264h394" fill="none" stroke="currentColor" opacity=".45"/>
+          <path d="M40 249l69-48 54 17 69-85 60 23 99-90" fill="none" stroke="var(--chart-accent)" stroke-width="4"/>
+          <path d="M40 271l69-27 54-10 69-40 60-7 99-38" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="5 7" opacity=".55"/>
+          <g fill="var(--chart-accent)" stroke="var(--figure)" stroke-width="3"><circle cx="40" cy="249" r="6"/><circle cx="109" cy="201" r="6"/><circle cx="163" cy="218" r="6"/><circle cx="232" cy="133" r="6"/><circle cx="292" cy="156" r="6"/><circle cx="391" cy="66" r="8"/></g>
+          <circle cx="391" cy="66" r="18" fill="none" stroke="var(--chart-accent)" opacity=".6"/>
+        </svg>
+        <figcaption>Illustration of a trend line and individual observations</figcaption>
+      </figure>
+    </section>
+
+    <section class="shell work" id="work" aria-labelledby="work-title">
+      <p class="eyebrow">Portfolio</p>
+      <h2 id="work-title">Selected work</h2>
+      <div class="filters" id="filters" role="group" aria-label="Filter work by category" hidden>
+        <button data-filter="all" aria-pressed="true">All work</button>
+        <button data-filter="project" aria-pressed="false">Projects</button>
+        <button data-filter="case" aria-pressed="false">Case studies</button>
+        <button data-filter="essay" aria-pressed="false">Writing</button>
+      </div>
+      <p id="filter-status" class="visually-hidden" role="status"></p>
+      <div class="cards">
+        <article class="card featured" data-category="project">
+          <div class="featured-copy">
+            <p class="eyebrow">Featured project · Individual</p>
+            <h3>College-Town Home Sales Interactive Analysis</h3>
+            <p>Explore how sale prices and market speed vary across college towns, and see what changes when extreme prices are filtered out.</p>
+            <p class="methods">Price validation · Medians · Interactive comparisons</p>
+            <div class="project-links">
+              <a class="project-button" href="https://jundeli1208.github.io/college-town-home-sales/" rel="external">Live Site ↗</a>
+              <a class="project-button secondary-button" href="https://github.com/JundeLi1208/college-town-home-sales" rel="external">GitHub ↗</a>
+              <a href="work.html#home-sales">Read the case study <span class="visually-hidden">for College-Town Home Sales Interactive Analysis</span> →</a>
+            </div>
+          </div>
+          <div class="featured-data">
+            <p class="featured-price"><strong>$889,000</strong><span>Davis, CA median valid sale price</span></p>
+            <dl>
+              <div><dt>Home sales</dt><dd>35,442</dd></div>
+              <div><dt>Cities</dt><dd>18</dd></div>
+              <div><dt>Campuses</dt><dd>11</dd></div>
+            </dl>
+          </div>
+        </article>
+        <article class="card" data-category="project">
+          <div class="art art-warehouse" aria-hidden="true"><span>Education</span><span>Demographics</span><span>Labor &amp; prices</span><strong>Pricing warehouse</strong></div>
+          <div class="card-copy">
+            <p class="eyebrow">Team · Course project</p>
+            <h3>Retail Pricing Data Warehouse for AWG</h3>
+            <p class="card-description">A shared data model for bringing education, demographic, and labor context into retail pricing analysis.</p>
+            <p class="methods">Warehouse schema · SQL joins · Pricing context</p>
+            <a class="card-link" href="work.html#awg">Read work item<span class="visually-hidden">: Retail Pricing Data Warehouse for AWG</span> →</a>
+          </div>
+        </article>
+        <article class="card" data-category="case">
+          <div class="art art-keys" aria-hidden="true"><span>UNITID</span><span>OPEID</span><span>State FIPS</span><span>SOC</span></div>
+          <div class="card-copy">
+            <p class="eyebrow">Case Study</p>
+            <h3>Multi-Source College Market Data Integration</h3>
+            <p class="card-description">How institution, geography, occupation, and time keys connect sources at different levels of detail.</p>
+            <p class="methods">UNITID and OPEID · Geography · Join grain</p>
+            <a class="card-link" href="work.html#integration">Read work item<span class="visually-hidden">: Multi-Source College Market Data Integration</span> →</a>
+          </div>
+        </article>
+        <article class="card" data-category="case">
+          <div class="art art-quality" aria-hidden="true"><span>One sale</span><span>→</span><span>Two matches</span><strong>2×</strong></div>
+          <div class="card-copy">
+            <p class="eyebrow">Case Study · Course example</p>
+            <h3>Data Quality Validation: Preventing Join Inflation</h3>
+            <p class="card-description">A small example shows how duplicate keys can double a total and how to catch the problem.</p>
+            <p class="methods">Join cardinality · Orphan rows · Reconciliation</p>
+            <a class="card-link" href="work.html#validation">Read work item<span class="visually-hidden">: Data Quality Validation: Preventing Join Inflation</span> →</a>
+          </div>
+        </article>
+        <article class="card" data-category="essay">
+          <div class="art art-grain" aria-hidden="true"><span>Sale A</span><span>Sale B</span><span>Sale C</span><strong>City summary</strong></div>
+          <div class="card-copy">
+            <p class="eyebrow">Case Study · Analytical essay</p>
+            <h3>Dimensional Modeling: Grain Before Metrics</h3>
+            <p class="card-description">What a row represents determines which totals, ratios, and questions the data can support.</p>
+            <p class="methods">Fact grain · Additive measures · Ratios</p>
+            <a class="card-link" href="work.html#grain">Read work item<span class="visually-hidden">: Dimensional Modeling: Grain Before Metrics</span> →</a>
+          </div>
+        </article>
+        <article class="card" data-category="essay">
+          <div class="art art-economics" aria-hidden="true"><span>Economics</span><span>↓</span><strong>Business analytics</strong></div>
+          <div class="card-copy">
+            <p class="eyebrow">Reflection</p>
+            <h3>From Economics to Business Analytics</h3>
+            <p class="card-description">From framing economic questions to building and communicating reproducible answers.</p>
+            <p class="methods">Economics · SQL · Communicating results</p>
+            <a class="card-link" href="work.html#economics">Read work item<span class="visually-hidden">: From Economics to Business Analytics</span> →</a>
+          </div>
+        </article>
+        <article class="card" data-category="case">
+          <div class="art art-agent" aria-hidden="true"><span>Define</span><span>Build</span><span>Verify</span><strong>↻</strong></div>
+          <div class="card-copy">
+            <p class="eyebrow">Individual · Case Study</p>
+            <h3>Building With a Coding Agent: A Verification-First Workflow</h3>
+            <p class="card-description">How I directed the interface and used independent calculations to check what it reported.</p>
+            <p class="methods">Requirements · Independent checks · UI testing</p>
+            <a class="card-link" href="work.html#agent">Read work item<span class="visually-hidden">: Building With a Coding Agent: A Verification-First Workflow</span> →</a>
+          </div>
+        </article>
+        <article class="card" data-category="essay">
+          <div class="art art-presentation" aria-hidden="true"><span>Question</span><span>Warehouse</span><strong>Evidence</strong></div>
+          <div class="card-copy">
+            <p class="eyebrow">Team · Course project reflection</p>
+            <h3>Turning a Data Warehouse Into a Stakeholder Presentation</h3>
+            <p class="card-description">How to explain a pricing warehouse and prepare to answer questions about the full pipeline.</p>
+            <p class="methods">Pricing questions · Validation evidence · Q&amp;A</p>
+            <a class="card-link" href="work.html#presentation">Read work item<span class="visually-hidden">: Turning a Data Warehouse Into a Stakeholder Presentation</span> →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="shell skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Evidence of skills</h2>
+      <dl class="evidence">
+        <div><dt>SQL and relational databases</dt><dd><a href="work.html#awg">AWG pricing warehouse</a> <span aria-hidden="true">·</span> <a href="work.html#validation">Join validation</a></dd></div>
+        <div><dt>Dimensional modeling and grain</dt><dd><a href="work.html#grain">Grain Before Metrics</a></dd></div>
+        <div><dt>Data integration and join keys</dt><dd><a href="work.html#integration">College market data integration</a></dd></div>
+        <div><dt>Data-quality validation</dt><dd><a href="work.html#validation">Preventing Join Inflation</a> <span aria-hidden="true">·</span> <a href="work.html#home-sales">Home-sales price checks</a></dd></div>
+        <div><dt>Pricing and business analysis</dt><dd><a href="work.html#awg">AWG pricing warehouse</a> <span aria-hidden="true">·</span> <a href="work.html#home-sales">Home-sales comparisons</a></dd></div>
+        <div><dt>Stakeholder communication</dt><dd><a href="work.html#presentation">Warehouse presentation</a></dd></div>
+        <div><dt>Interactive web analysis</dt><dd><a href="work.html#home-sales">Home-sales interactive report</a> <span aria-hidden="true">·</span> <a href="work.html#agent">Verification-first workflow</a></dd></div>
+      </dl>
+    </section>
+
+    <section id="about" class="about" aria-labelledby="about-title">
+      <div class="shell about-inner">
+        <div><p class="eyebrow">Background</p><h2 id="about-title">About me</h2></div>
+        <div>
+          <p>I earned a Bachelor of Science in Economics from Syracuse University’s Maxwell School. I’m now pursuing a Master of Science in Business Analytics at the University of Illinois Urbana-Champaign’s Gies College of Business.</p>
+          <p>Economics gave me a way to frame questions about markets and pricing. In business analytics, I’m developing the practical side of that work, from querying a database with SQL and checking the quality of a join to explaining a result and the assumptions behind it.</p>
+          <p>My interests include business analytics, data strategy, pricing, databases, data quality, and decision-making. The projects here show how I work through questions where the answer depends on how the data is structured and measured.</p>
+          <p><a href="mailto:13203109983@163.com">13203109983@163.com</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell photography" id="photography" aria-labelledby="photography-title">
+      <h2 id="photography-title">Photography</h2>
+      <p class="photo-credit">All photographs were taken by Junde Li.</p>
+      <div class="photo-grid">
+        <figure class="photo-card">
+          <a href="assets/photos/campus-basketball-court.webp" aria-label="Enlarge Campus Court">
+            <img src="assets/photos/campus-basketball-court.webp" width="900" height="1600" alt="A wide indoor basketball court with blue and orange lines, hanging hoops, and a few players." loading="lazy" decoding="async">
+          </a>
+          <figcaption><h3>Campus Court</h3><p>Court markings curve across a polished gym floor.</p></figcaption>
+        </figure>
+        <figure class="photo-card">
+          <a href="assets/photos/courtside-scoreboard.webp" aria-label="Enlarge Under the Scoreboard">
+            <img src="assets/photos/courtside-scoreboard.webp" width="900" height="1600" alt="A large red scoreboard hangs above a basketball court as players and photographers gather near the baseline." loading="lazy" decoding="async">
+          </a>
+          <figcaption><h3>Under the Scoreboard</h3><p>A courtside view beneath the red arena screens.</p></figcaption>
+        </figure>
+        <figure class="photo-card">
+          <a href="assets/photos/basketball-statue.webp" aria-label="Enlarge Reaching for the Rim">
+            <img src="assets/photos/basketball-statue.webp" width="1200" height="1600" alt="A statue of a leaping basketball player holds a ball overhead in a high-ceilinged atrium." loading="lazy" decoding="async">
+          </a>
+          <figcaption><h3>Reaching for the Rim</h3><p>A sculpted player reaches upward beneath red lights.</p></figcaption>
+        </figure>
+        <figure class="photo-card">
+          <a href="assets/photos/basketball-warmup-shot.webp" aria-label="Enlarge Practice Shot">
+            <img src="assets/photos/basketball-warmup-shot.webp" width="905" height="1600" alt="A player seen from behind holds a shooting pose as the ball rises above rows of black courtside chairs." loading="lazy" decoding="async">
+          </a>
+          <figcaption><h3>Practice Shot</h3><p>A basketball hangs in the air above the shooter’s follow-through.</p></figcaption>
+        </figure>
+        <figure class="photo-card">
+          <a href="assets/photos/river-bridge-and-skyline.webp" aria-label="Enlarge Across the River">
+            <img src="assets/photos/river-bridge-and-skyline.webp" width="1200" height="1600" alt="A river and stepped walkway lead toward a low red bridge framed by tall buildings under an overcast sky." loading="lazy" decoding="async">
+          </a>
+          <figcaption><h3>Across the River</h3><p>A red steel bridge spans the river between towers.</p></figcaption>
+        </figure>
+        <figure class="photo-card">
+          <a href="assets/photos/glass-tower-on-river.webp" aria-label="Enlarge Glass on the Water">
+            <img src="assets/photos/glass-tower-on-river.webp" width="1200" height="1600" alt="A reflective glass tower fills the frame beside a river with a white boat moored at the edge." loading="lazy" decoding="async">
+          </a>
+          <figcaption><h3>Glass on the Water</h3><p>A curved glass tower rises above the riverbank.</p></figcaption>
+        </figure>
+        <figure class="photo-card">
+          <a href="assets/photos/river-skyline-at-night.webp" aria-label="Enlarge River After Dark">
+            <img src="assets/photos/river-skyline-at-night.webp" width="1200" height="1600" alt="An elevated nighttime view shows lit high-rises, a bridge, and reflections in a dark river." loading="lazy" decoding="async">
+          </a>
+          <figcaption><h3>River After Dark</h3><p>Windows and streetlights trace the river at night.</p></figcaption>
+        </figure>
+        <figure class="photo-card">
+          <a href="assets/photos/salmon-and-rice.webp" aria-label="Enlarge Salmon and Rice">
+            <img src="assets/photos/salmon-and-rice.webp" width="1600" height="900" alt="An overhead view of a meal with a salmon fillet, rice, soup, seaweed, and colorful pickled vegetables." loading="lazy" decoding="async">
+          </a>
+          <figcaption><h3>Salmon and Rice</h3><p>Grilled salmon, rice, and small dishes share a tray.</p></figcaption>
+        </figure>
+        <figure class="photo-card">
+          <a href="assets/photos/chocolate-dessert.webp" aria-label="Enlarge Chocolate and Cream">
+            <img src="assets/photos/chocolate-dessert.webp" width="900" height="1600" alt="A close-up of a plated chocolate dessert with thin crisp pieces, a pale green scoop, and dark sauce." loading="lazy" decoding="async">
+          </a>
+          <figcaption><h3>Chocolate and Cream</h3><p>Chocolate layers and a pale green scoop sit over swirls of sauce.</p></figcaption>
+        </figure>
+        <figure class="photo-card">
+          <a href="assets/photos/seared-meat-plate.webp" aria-label="Enlarge At the Dinner Table">
+            <img src="assets/photos/seared-meat-plate.webp" width="900" height="1600" alt="Pieces of seared meat sit on a white plate with a fork and a small yellow garnish." loading="lazy" decoding="async">
+          </a>
+          <figcaption><h3>At the Dinner Table</h3><p>A close view of a seared cut and silverware in warm light.</p></figcaption>
+        </figure>
+      </div>
+      <dialog class="lightbox" aria-labelledby="lightbox-title">
+        <div class="lightbox-bar">
+          <p id="lightbox-position" role="status"></p>
+          <form method="dialog"><button autofocus>Close</button></form>
+        </div>
+        <figure>
+          <img class="lightbox-image" alt="">
+          <figcaption><h3 id="lightbox-title"></h3><p id="lightbox-caption"></p></figcaption>
+        </figure>
+        <div class="lightbox-controls">
+          <button type="button" data-photo-step="-1">← Previous</button>
+          <button type="button" data-photo-step="1">Next →</button>
+        </div>
+      </dialog>
+    </section>
+  </main>
+  <footer id="contact" class="site-footer">
+    <div class="shell footer-inner">
+      <div>
+        <h2>Get in touch</h2>
+        <a class="footer-email" href="mailto:13203109983@163.com">13203109983@163.com</a>
+      </div>
+      <a href="#main">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
