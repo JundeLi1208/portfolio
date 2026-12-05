@@ -289,3 +289,34 @@ body:has(.lightbox[open]) { overflow: hidden; }
 @media (max-width: 620px) {
   .featured, .evidence div { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Final typography and interaction refinements */
+.hero { padding-block: clamp(2.25rem, 6.8vw, 6.25rem); }
+.hero h1 { font-size: clamp(4rem, 10vw, 8rem); }
+.hero-lead { font-weight: 700; }
+.hero-school { color: var(--muted); line-height: 1.4; margin-top: .3rem; }
+.hero-summary { max-width: 43ch; }
+.hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem 1.2rem; margin-top: 1.3rem; }
+.hero-actions .primary { margin-top: 0; }
+.contact-link, .footer-email { font-weight: 700; }
+.footer-inner { align-items: center; }
+.site-footer { background: var(--soft); padding-block: clamp(1.6rem, 4vw, 3rem); }
+.site-footer h2 { font-size: clamp(1.65rem, 3vw, 2.3rem); margin-bottom: .45rem; }
+a[href^="mailto:"] { overflow-wrap: anywhere; }
+.card-copy h3 { text-wrap: pretty; }
+.card-copy .methods { margin-top: auto; }
+.card-description { margin-bottom: .4rem; }
+.card-link, .project-links a { min-height: 44px; display: inline-flex; align-items: center; }
+button, .project-button, .primary { transition: border-color .15s ease, background-color .15s ease; }
+.photo-card a:hover img { opacity: .92; }
+.photo-card img[src$="campus-basketball-court.webp"] { object-position: center 30%; }
+.photo-card img[src$="courtside-scoreboard.webp"] { object-position: center 38%; }
+.photo-card img[src$="basketball-statue.webp"] { object-position: center 59%; }
+.photo-card img[src$="basketball-warmup-shot.webp"] { object-position: center 45%; }
+.photo-card img[src$="river-skyline-at-night.webp"] { object-position: center 65%; }
+html:has(.lightbox[open]) { overflow: hidden; overscroll-behavior: none; }
+@media (max-width: 480px) {
+  .hero { gap: 1.4rem; }
+  .hero-figure { max-width: 100%; }
+}
+.lightbox:not([open]) { display: none; }

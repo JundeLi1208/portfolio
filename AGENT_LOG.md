@@ -21,3 +21,11 @@ Verified all ten repository-relative images in the gallery and lightbox in Chrom
 Junde Li requested a faster employer review on the existing pull request. Featured the college-town home-sales project with verified figures and links to the report and source. Added seven evidence links grouped by skill area, standardized card labels and methods, and added article headings, a current-article index, and Previous and Next navigation. Preserved the eight articles, ten photo assets, and project and photography credits.
 
 Tested both pages in Chromium at 320, 375, 768, and 1280 px, including light and dark modes, keyboard navigation, filters, the mobile menu, theme persistence, and all ten gallery and lightbox images. Verified internal anchors, work-item navigation, and the GitHub source URL. GitHub reports the expected Live Site URL as successfully deployed. The cloud proxy denied direct requests to that Pages host.
+
+## December 4, 2026 · Portfolio Improvement Round 3
+
+Junde Li requested the final visual, accuracy, accessibility, and grading audit. Refined the introduction, project actions, contact section, thumbnail framing, and lightbox scroll lock. Proofread the About section, all eight work items, their cards and navigation, and all ten photo titles, captions, and descriptions. Retained the photo assets, AWG team credits, source attribution, and synthetic-example labels. Documented the Codex Cloud build in the README.
+
+Reproduced the home-sales figures from the linked project's current CSV and cross-checked its documented methods. Verified both pages under the `/portfolio/` subpath in Chromium at 320, 375, 768, and 1280 px in both themes, including internal links, the email target, asset loading, keyboard and touch interactions, reduced motion, and the gallery. Automated axe checks found no violations on either page or in the open lightbox. Confirmed that the content remains available with JavaScript disabled and photo links open directly when modal support is unavailable.
+
+Confirmed the portfolio repository is public and Pages is configured for GitHub Actions from `main`. The home-sales source repository returned HTTP 200 and GitHub reports a successful deployment at its live URL. The cloud proxy blocked direct access to that Pages host. The portfolio workflow will be verified after an approved merge triggers deployment.

@@ -1,6 +1,6 @@
 # Junde Li | Business Analytics Portfolio
 
-An English-language professional portfolio covering business analytics, retail pricing, data integration, and data quality. It includes eight projects and essays, with team course work clearly credited.
+An English-language professional portfolio covering business analytics, retail pricing, data integration, and data quality. It includes eight projects and essays, with team course work clearly credited. Built with ChatGPT Codex Cloud using GPT-6.2 Sol.
 
 ## Structure
 
@@ -14,7 +14,7 @@ An English-language professional portfolio covering business analytics, retail p
 
 ## Portfolio improvements
 
-The photography gallery adds ten original images and a keyboard-accessible lightbox. Round 2 gives the home-sales project a prominent spot, connects seven skill areas to published work, and adds a work index that highlights the current article, with Previous and Next links.
+The photography gallery adds ten original images and a keyboard-accessible lightbox. Round 2 gives the home-sales project a prominent spot, connects seven skill areas to published work, and adds a work index that highlights the current article, with Previous and Next links. Round 3 refines the first screen and contact links, reviews photo crops and captions, and verifies accessibility, content, and deployment paths.
 
 ## Local preview
 

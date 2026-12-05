@@ -60,7 +60,7 @@
           <h3>Interactive exploration</h3>
           <p>The Explore view lets visitors filter by city or campus area, closing year, exact bedroom count, sale price, living area, and basement status. The city map uses median coordinates from available sale records. The Compare view puts two cities or campus areas side by side with valid-price counts and median price, days on market, and campus distance. Independently controlled questions let visitors change inputs for bedroom-count comparisons, days on market in a price range, monthly closings, or distance to campus. Layout and controls were refined for phone and desktop use.</p>
           <h3>Takeaway</h3>
-          <p>Verification included re-running core questions with a separate Python script, checking totals before and after the price rule, and comparing the same interactive settings against expected results. Of the 35,442 records, 35,371 met the price rule.</p>
+          <p>A separate Python script reproduced the core answers. I also compared totals before and after filtering and checked interactive settings against expected results. Of the 35,442 records, 35,371 met the price rule. Showing both counts and the price rule helps explain changes like Athens’s drop in the mean-price ranking.</p>
           <ul class="source-links">
             <li><a href="https://jundeli1208.github.io/college-town-home-sales/" rel="external">Live analysis (external ↗)</a></li>
             <li><a href="https://github.com/JundeLi1208/college-town-home-sales" rel="external">Source repository and data documentation (GitHub ↗)</a></li>
@@ -74,7 +74,7 @@
           <p class="standfirst">The team built a warehouse to bring market context into retail pricing analysis for AWG, the course project’s stakeholder.</p>
           <h3>Approach</h3>
           <p>Our team integrated College Scorecard and IPEDS for institution data, the American Community Survey (ACS) for demographic context, and two Bureau of Labor Statistics products. CPI-U provided price-level context and Occupational Employment and Wage Statistics (OEWS) provided occupational wage context. These sources measure different populations, periods, and geographic units, so the warehouse needed to preserve those distinctions.</p>
-          <div class="diagram warehouse-flow" aria-label="Education, demographics, and labor and price context feed a shared warehouse for pricing analysis">
+          <div class="diagram warehouse-flow" role="group" aria-label="Education, demographics, and labor and price context feed a shared warehouse for pricing analysis">
             <span>Education</span><span>Demographics</span><span>Labor &amp; prices</span><strong>Shared warehouse → Pricing analysis</strong>
       </div>
       <h3>My Role</h3>
@@ -177,7 +177,7 @@
     <article id="agent" class="story" aria-labelledby="agent-title">
       <p class="eyebrow">Individual case study</p>
       <h2 id="agent-title">Building With a Coding Agent: A Verification-First Workflow</h2>
-      <p class="standfirst">I directed the college-town home sales project and checked the analysis. The coding agent built the interface.</p>
+      <p class="standfirst">How do I verify the answers in an interactive report when a coding agent builds the interface?</p>
       <h3>Approach</h3>
       <ol class="steps"><li>Specify the question and formula</li><li>Build and exercise the controls</li><li>Check an independent calculation</li><li>Refine and test again</li></ol>
       <h3>My Role</h3>
@@ -207,7 +207,13 @@
     </div>
   </main>
   <footer id="contact" class="site-footer">
-    <div class="shell footer-inner"><span>Junde Li</span><a href="mailto:13203109983@163.com">13203109983@163.com</a><a href="#main">Back to top ↑</a></div>
+    <div class="shell footer-inner">
+      <div>
+        <h2>Get in touch</h2>
+        <a class="footer-email" href="mailto:13203109983@163.com">13203109983@163.com</a>
+      </div>
+      <a href="#main">Back to top ↑</a>
+    </div>
   </footer>
 </body>
 </html>
